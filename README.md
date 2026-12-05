@@ -204,6 +204,7 @@ Plugins organized by section and ordered alphabetically.
 * [init.nvim](https://github.com/Blacksuan19/init.nvim)
 * [Janus](https://github.com/carlhuda/janus)
 * [LazyVim](https://github.com/LazyVim/LazyVim)
+* [Leader](https://github.com/sazardev/leader) - A fast, opinionated Neovim configuration with its own GPU window, Zed-like menus and an inline AI agent.
 * [LunarVim](https://github.com/lunarvim/lunarvim)
 * [NvChad](https://nvchad.com/)
 * [spf13](https://github.com/spf13/spf13-vim)
